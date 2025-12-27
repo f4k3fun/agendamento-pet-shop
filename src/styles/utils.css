@@ -1,0 +1,21 @@
+.container {
+  --max-width: 375px;
+  --padding-top: 3.5rem;
+  width: min(var(--max-width), 100% - var(--px-base) * 2 );
+  margin-inline: auto;
+  height: 100vh;
+  padding-top: var(--padding-top);
+}
+
+.border-bottom{
+    border-bottom: solid 1px var(--border-divisor);
+}
+
+
+
+@media (width >= 80em){
+  .container {
+    --max-width: 54em;
+    --padding-top: 5rem;
+  }
+}

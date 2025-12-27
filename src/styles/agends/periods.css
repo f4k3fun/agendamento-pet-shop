@@ -1,0 +1,95 @@
+.periods{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  padding-bottom: 6rem;
+}
+
+.periods .schedules-period {
+  background-color: var(--backgroun-tertiary);
+  border-radius: .625rem;
+}
+
+
+.periods .schedules-period header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .75rem 1.25rem;
+  
+  border-bottom: solid 1px var(--border-divisor);
+}
+
+.periods .schedules-period header .title-period {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+}
+.periods .schedules-period header .title-period img{
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: cover;
+}
+
+.periods .schedules-period header .title-period h2 {
+  font: var(--label-large);
+  color: var(--content-primary);
+}
+
+.periods .schedules-period header span {
+  font: var(--label-large);
+  color: var(--content-secondary);
+}
+
+.periods .schedules-period ul[role="list"]{
+  list-style: none;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.periods .schedules-period ul[role="list"] .scheduling {
+  padding: .75rem;
+  display: grid;
+  gap: .5rem;
+} 
+
+.periods .schedules-period ul[role="list"] .scheduling div strong{
+  font: var(--label-medium);
+  color: var(--content-primary);
+  margin-right: .25rem;
+}
+
+.periods .schedules-period ul[role="list"] .scheduling div strong:nth-child(1){
+  margin-right: .5rem;
+}
+
+
+.periods .schedules-period ul[role="list"] .scheduling div span{
+  font: var(--paragraph-medium);
+  color: var(--content-secondary);
+}
+
+.periods .schedules-period ul[role="list"] .scheduling p {
+  font: var(--paragraph-medium);
+  color: var(--content-secondary);
+}
+
+.periods .schedules-period ul[role="list"] .scheduling span {
+  font: var(--paragraph-small);
+  color: var(--content-tertiary);
+  justify-self: end;
+}
+
+
+@media (width >= 80em){
+  .periods .schedules-period ul[role="list"] .scheduling {
+    grid-auto-flow: column;
+    
+  }
+  .periods .schedules-period ul[role="list"] .scheduling div strong:nth-child(1){
+    margin-right: 1rem;
+  }
+}

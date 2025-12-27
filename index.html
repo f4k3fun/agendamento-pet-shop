@@ -15,8 +15,202 @@
   
 </head>
 <body>
-  <p>
-    Ola
-  </p>
+
+  <div id="logo"><img src="./src/assets/logo.svg" alt="Mundo pet"></div>
+  <div class="container">
+  <main>
+    <header class="agend-date">
+      <div>
+      <h1>Sua agenda</h1>
+      <p>Aqui voce pode ver todos os clientes e servicos agendados para hoje.</p>
+      </div>
+      <input data-input="date" type="date">
+    </header>
+
+    <div class="periods">
+
+      <!--Morning-->
+      <section id="morning" class="schedules-period">
+        <header>
+          <div class="title-period">
+            <img src="./src/assets/icon/sun-fog.svg" alt="">
+            <h2>Morning</h2>
+          </div>
+          <span>
+            09h-12h
+          </span>
+        </header>
+        <ul role="list">
+          <li class="scheduling">
+            <div>
+              <strong>09:00</strong>
+              <strong>Thor</strong>
+              <span>/ Fernanda Costa</span>
+            </div>
+
+            <p>Vacinacao</p>
+            <span class="remove-scheduling">Romover agendamento</span>
+          </li>
+          <li class="scheduling">
+            <div>
+              <strong>09:00</strong>
+              <strong>Thor</strong>
+              <span>/ Fernanda Costa</span>
+            </div>
+          
+            <p>Vacinacao</p>
+            <span class="remove-scheduling">Romover agendamento</span>
+          </li>
+        </ul>
+      </section>
+
+      <!--Afternoon-->
+      <section id="afternoon" class="schedules-period">
+        <header>
+          <div class="title-period">
+            <img src="./src/assets/icon/afternoonIcon.svg" alt="">
+            <h2>Afternoon</h2>
+          </div>
+          <span>
+            13h-18h
+          </span>
+        </header>
+        <ul role="list">
+          <li class="scheduling">
+            <div>
+              <strong>09:00</strong>
+              <strong>Thor</strong>
+              <span>/ Fernanda Costa</span>
+            </div>
+      
+            <p>Vacinacao</p>
+            <span class="remove-scheduling">Romover agendamento</span>
+          </li>
+          <li class="scheduling">
+            <div>
+              <strong>09:00</strong>
+              <strong>Thor</strong>
+              <span>/ Fernanda Costa</span>
+            </div>
+      
+            <p>Vacinacao</p>
+            <span class="remove-scheduling">Romover agendamento</span>
+          </li>
+        </ul>
+      </section>
+
+      <!--Night-->
+      <section id="night" class="schedules-period">
+        <header>
+          <div class="title-period">
+            <img src="./src/assets/icon/nightIcon.svg" alt="">
+            <h2>Night</h2>
+          </div>
+          <span>
+            19h-21h
+          </span>
+        </header>
+        <ul role="list">
+          <li class="scheduling">
+            <div>
+              <strong>09:00</strong>
+              <strong>Thor</strong>
+              <span>/ Fernanda Costa</span>
+            </div>
+      
+            <p>Vacinacao</p>
+            <span class="remove-scheduling">Romover agendamento</span>
+          </li>
+          <li class="scheduling">
+            <div>
+              <strong>09:00</strong>
+              <strong>Thor</strong>
+              <span>/ Fernanda Costa</span>
+            </div>
+      
+            <p>Vacinacao</p>
+            <span class="remove-scheduling">Romover agendamento</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="footer">
+    <button type="button" class="btn" id="show-form"> Novo Agendamento</button>
+    </div>
+  </main>
+
+  <!--Modal do formulario-->
+  </div>
+
+  <div class="modal-contain">
+
+    <!--Conteudo principal-->
+    <div class="modal">
+
+      <div class="contain">
+      <header>
+        <h2>Agende um atendimento</h2>
+        <p>Preencha os dados do cliente para realizar o agendamento:</p>
+      </header>
+
+      <form>
+        <div class="wrapper">
+          <label for="name">Nome do tutor</label>
+          <div class="input">
+            <img src="./src/assets/icon/User--Streamline-Solar.png" alt="">
+            <input  type="text" name="name" id="name" placeholder="Helena Souza">
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <label for="namePet">Nome do pet</label>
+          <div class="input">
+            <img src="./src/assets/icon/Pet-Paw--Streamline-Core.png" alt="">
+            <input  type="text" name="namePet" id="namePet" placeholder="Cheddar">
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <label for="tel">Telefone</label>
+          <div class="input">
+            <img src="./src/assets/icon/Phone--Streamline-Solar.png" alt="">
+            <input  type="text" name="tel" id="tel" placeholder="(00) 0 0000-0000">
+          </div>
+        </div>
+
+        <div class="wrapper">
+          <label for="description">Descriacao do servico</label>
+          <div class="input">
+            <textarea name="description" id="description" rows="4"></textarea>
+          </div>
+        </div>
+
+        <div class="wrap">
+          <div>
+            <label for="name">Data</label>
+            <input data-input="date" type="date" name="name" id="name" placeholder="Helena Souza">
+          </div>
+        
+          <div >
+            <label for="hor">Hora</label>
+            <div class="input">
+            <img src="./src/assets/icon/Clock-Circle--Streamline-Solar.png" alt="">
+            <select name="hor" id="hor">
+              <option value="12:00" disabled selected >12:00</option>
+              <option value="09:00" >12:00</option>
+
+            </select>
+            </div>
+          </div>
+        </div>
+        <button type="submit" class="btn" id="newSechedule">agendar</button>
+
+      </form>
+      </div>
+    </div>
+    
+
+  </div>
 </body>
 </html>

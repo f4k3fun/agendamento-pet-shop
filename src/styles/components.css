@@ -1,0 +1,62 @@
+#logo {
+  padding: 0.75rem 1.25rem;
+  display: inline-block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #2E2C30;
+  border-bottom-right-radius: 1.25rem;
+}
+
+#logo img {
+  object-fit: cover;
+}
+
+
+input[data-input="date"]{
+  padding: .75rem .75rem .75rem 2.5rem;
+  position: relative;
+  background-color: transparent;
+  border: solid 1.25px var(--border-primary);
+  outline: none;
+  border-radius: .5rem;
+  font: 400 1rem/.67 "Inter", sans-serif;
+  color: var(--content-secondary);
+
+  width: fit-content;
+
+
+  &::-webkit-calendar-picker-indicator{
+    opacity: 0;
+  }
+
+  &::before{
+    content: "";
+    width: 1.25rem;
+    height: 1.25rem;
+    position: absolute;
+    left: .75rem;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  &::after {
+       content: "";
+       width: 1.25rem;
+       height: 1.25rem;
+       position: absolute;
+       top: 50%;
+       transform: translateY(-50%);
+        background: url(../assets/icon/arrow-bottom.svg);
+        right: .75rem;
+  }
+  
+
+}
+
+input[data-input="date"]{
+  &::before {
+    background: url(../assets/icon/Calendar.svg) no-repeat center/cover;
+  }
+}
+

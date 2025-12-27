@@ -1,0 +1,31 @@
+main .agend-date {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  margin-top: .75rem;
+
+}
+
+main .agend-date div{
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+main .agend-date div h1 {
+  font: var(--title);
+  color: #F5F4F5;
+}
+
+main .agend-date div p {
+  font: var(--paragraph-medium);
+  color: var(--content-secondary)
+}
+
+@media (width >= 80em){
+  main .agend-date {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}

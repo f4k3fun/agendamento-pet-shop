@@ -1,1 +1,7 @@
 @import url(./global.css);
+@import url(./components.css);
+@import url(./utils.css);
+@import url(./agends/agend.css);
+@import url(./agends/periods.css);
+@import url(./component-fields/button.css);
+@import url(./modal/modal.css);

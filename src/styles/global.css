@@ -13,6 +13,7 @@
   --content-brand: #9282FA;
   --background-primary: #151515;
   --background-secondary: #23242C;
+  --backgroun-tertiary: #23242C;
   --background-brand: #9282FA;
   --background-highlights: #BDB4FA;
 
@@ -31,14 +32,45 @@
   --ff-inter-tight: "Inter Tight", sans-serif;
   --ff-inter: "Inter", sans-serif;
 
-  --title: 700 1.5rem/1.33 var(--ff-inter-tight);
+  --title: 500 1.5rem/1.33 var(--ff-inter-tight);
 
-  --paragraph-medium: 500 0.875rem/1 var(--ff-inter);
-  --paragraph-small: 500 0.75rem/0.67 var(--ff-inter);
+  --paragraph-medium: 400 0.875rem/1 var(--ff-inter);
+  --paragraph-small: 400 0.75rem/0.67 var(--ff-inter);
   --label-large: 700 1rem/1 var(--ff-inter);
-  --label-meidum: 700 0.875rem/1 var(--ff-inter);
+  --label-medium: 700 0.875rem/1 var(--ff-inter);
   --paragraph-medium: 500 0.875rem/1 var(--ff-inter);
   --label-small: 700 0.75rem/0.67 var(--ff-inter);
-  --link: 500 0.75rem/0.67 var(--ff-inter);
+  --link: 400 0.75rem/0.67 var(--ff-inter);
 
+
+  --px-base: 1.25rem;
+}
+
+body {
+  background-color: var(--background-primary);
+  height: 100vh;
+  overflow: hidden;
+
+  
+}
+
+::-webkit-scrollbar {
+  width: 2px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(155, 140, 255, 0.6);
+  border-radius: 5px;
+}
+
+
+
+@media (width >= 80em){
+  :root{
+    --px-base: 2.5rem;
+  }
 }
