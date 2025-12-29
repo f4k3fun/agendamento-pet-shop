@@ -26,9 +26,7 @@ input[data-input="date"]{
   width: fit-content;
 
 
-  &::-webkit-calendar-picker-indicator{
-    opacity: 0;
-  }
+ 
 
   &::before{
     content: "";
@@ -40,16 +38,7 @@ input[data-input="date"]{
     transform: translateY(-50%);
   }
 
-  &::after {
-       content: "";
-       width: 1.25rem;
-       height: 1.25rem;
-       position: absolute;
-       top: 50%;
-       transform: translateY(-50%);
-        background: url(../assets/icon/arrow-bottom.svg);
-        right: .75rem;
-  }
+  
   
 
 }

@@ -24,7 +24,7 @@
       <h1>Sua agenda</h1>
       <p>Aqui voce pode ver todos os clientes e servicos agendados para hoje.</p>
       </div>
-      <input data-input="date" type="date">
+      <input data-input="date" class="date" type="date" id="dateSchedules">
     </header>
 
     <div class="periods">
@@ -41,26 +41,17 @@
           </span>
         </header>
         <ul role="list">
+          <!--EXEMPLO DE LI
           <li class="scheduling">
             <div>
               <strong>09:00</strong>
               <strong>Thor</strong>
               <span>/ Fernanda Costa</span>
             </div>
-
+      
             <p>Vacinacao</p>
             <span class="remove-scheduling">Romover agendamento</span>
-          </li>
-          <li class="scheduling">
-            <div>
-              <strong>09:00</strong>
-              <strong>Thor</strong>
-              <span>/ Fernanda Costa</span>
-            </div>
-          
-            <p>Vacinacao</p>
-            <span class="remove-scheduling">Romover agendamento</span>
-          </li>
+          </li> -->
         </ul>
       </section>
 
@@ -76,26 +67,8 @@
           </span>
         </header>
         <ul role="list">
-          <li class="scheduling">
-            <div>
-              <strong>09:00</strong>
-              <strong>Thor</strong>
-              <span>/ Fernanda Costa</span>
-            </div>
-      
-            <p>Vacinacao</p>
-            <span class="remove-scheduling">Romover agendamento</span>
-          </li>
-          <li class="scheduling">
-            <div>
-              <strong>09:00</strong>
-              <strong>Thor</strong>
-              <span>/ Fernanda Costa</span>
-            </div>
-      
-            <p>Vacinacao</p>
-            <span class="remove-scheduling">Romover agendamento</span>
-          </li>
+         
+          
         </ul>
       </section>
 
@@ -111,32 +84,13 @@
           </span>
         </header>
         <ul role="list">
-          <li class="scheduling">
-            <div>
-              <strong>09:00</strong>
-              <strong>Thor</strong>
-              <span>/ Fernanda Costa</span>
-            </div>
-      
-            <p>Vacinacao</p>
-            <span class="remove-scheduling">Romover agendamento</span>
-          </li>
-          <li class="scheduling">
-            <div>
-              <strong>09:00</strong>
-              <strong>Thor</strong>
-              <span>/ Fernanda Costa</span>
-            </div>
-      
-            <p>Vacinacao</p>
-            <span class="remove-scheduling">Romover agendamento</span>
-          </li>
+          
         </ul>
       </section>
     </div>
 
     <div class="footer">
-    <button type="button" class="btn" id="show-form"> Novo Agendamento</button>
+    <button type="button" class="btn" id="show"> Novo Agendamento</button>
     </div>
   </main>
 
@@ -188,8 +142,8 @@
 
         <div class="wrap">
           <div>
-            <label for="name">Data</label>
-            <input data-input="date" type="date" name="name" id="name" placeholder="Helena Souza">
+            <label for="dateForm">Data</label>
+            <input data-input="date" type="date" name="dateForm" class="date" id="dateForm" >
           </div>
         
           <div >
@@ -197,8 +151,7 @@
             <div class="input">
             <img src="./src/assets/icon/Clock-Circle--Streamline-Solar.png" alt="">
             <select name="hor" id="hor">
-              <option value="12:00" disabled selected >12:00</option>
-              <option value="09:00" >12:00</option>
+              <option disabled selected >Selecione o horario</option>
 
             </select>
             </div>
@@ -212,5 +165,7 @@
     
 
   </div>
+
+  <script type="module" src="./src/main.js"></script>
 </body>
 </html>

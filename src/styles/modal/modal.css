@@ -18,8 +18,14 @@
   border-radius: .75rem;
   padding: 2.5rem .6rem;
   max-height: 100%;
+  
 
 }
+
+.modal-contain.visible .modal {
+  animation: show .5s linear;
+}
+
 .modal-contain .modal .contain{
   max-height: 100%;
   overflow-y: scroll;
@@ -150,6 +156,15 @@ label {
 
 .visible {
   display: flex;
+}
+
+@keyframes show{
+  from{
+    transform: scale(0.5);
+  }
+  to{
+    transform: scale(1);
+  }
 }
 
 @media (width >= 80em){

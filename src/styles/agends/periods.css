@@ -87,6 +87,7 @@
 @media (width >= 80em){
   .periods .schedules-period ul[role="list"] .scheduling {
     grid-auto-flow: column;
+    grid-template-columns: 1fr 1fr 1fr;
     
   }
   .periods .schedules-period ul[role="list"] .scheduling div strong:nth-child(1){
